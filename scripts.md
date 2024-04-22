@@ -15,5 +15,7 @@ Coalining of several records to a spectral line maximum
 ## 03_integrate
 Allow to determine absorbance (integral of the line profile) of a selected line. The results are printed to the screen. 
 
+## test.py
+temporally file for experiments. Transfer of the scripts from Spider to PyCharm  
 
   
