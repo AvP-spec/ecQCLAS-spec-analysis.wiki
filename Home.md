@@ -1,7 +1,9 @@
 # Welcome to the ecQCLAS-spec-analysis wiki!
 
 ecQCLAS: external cavity Quantum Cascade Laser Absorption Spectroscopy  
+
 spec: spectra, spectrum, spectral 
+
 LAS: Laser Absorption Spectroscopy
 
 It is main modules of a software used in: A V Pipa et al Plasma Sources Sci. Technol. 32 (2023) 085011 (12pp) https://doi.org/10.1088/1361-6595/ace9f9
