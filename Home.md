@@ -25,4 +25,6 @@ Originally the scripts were used in Spyder, but this version was adopted to PyCh
 
  **`scripts`**  - scripts to be executed 
 
+![screenshot of the package structure](https://github.com/AvP-spec/ecQCLAS-spec-analysis/blob/main/screenshots/structure/00Structure.png)
+
 
